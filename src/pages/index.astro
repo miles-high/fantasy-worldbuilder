@@ -1,0 +1,33 @@
+---
+import '../styles/global.css';
+import Generator from '../components/Generator.jsx';
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="description" content="Generate imaginative fantasy worldbuilding elements for writers, tabletop RPG players, and creative storytellers." />
+		<title>Fantasy Worldbuilding Generator</title>
+	</head>
+	<body class="bg-slate-900 text-slate-100 min-h-screen">
+		<div class="container mx-auto px-4 py-8 max-w-4xl">
+			<header class="text-center mb-12">
+				<h1 class="text-4xl md:text-5xl font-bold text-amber-400 mb-4">
+					Fantasy Worldbuilding Generator
+				</h1>
+				<p class="text-slate-400 text-lg">
+					Spark your imagination with unique fantasy elements for your stories and campaigns
+				</p>
+			</header>
+
+			<main>
+				<Generator client:load />
+			</main>
+
+			<footer class="mt-16 text-center text-slate-500 text-sm">
+				<p>Built with Astro + React + Tailwind</p>
+			</footer>
+		</div>
+	</body>
+</html>
